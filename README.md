@@ -5,7 +5,7 @@
 ## Membres du groupe
 
 - **Étudiant 1 : Pierre Shilosky — compte GitHub : [@Losky-dotcom](https://github.com/Losky-dotcom)
-- **Étudiant 2 :** Cablan Christ David — compte GitHub : 
+- **Étudiant 2 :** Cablan Christ David — compte GitHub : https://github.com/cablanChristDavid
 
 > Avant la remise, compléter les noms officiels, les comptes GitHub et les numéros Apogée (uniquement dans le courriel de remise, pas nécessairement dans le dépôt public).
 
