@@ -1,3 +1,2 @@
-Ajoutez dans ce dossier une capture de la page Rarible du NFT « Fintech logo ».
-Vous pouvez nommer le fichier : rarible-nft.png
-Vérifiez qu'aucune information sensible n'est visible dans vos captures.
+
+https://og.rarible.com/token/0xc9154424b823b10579895ccbe442d41b9abd96ed:92227575672227967683947200544611470348082402821465327862010781958902296608769?tab=history
